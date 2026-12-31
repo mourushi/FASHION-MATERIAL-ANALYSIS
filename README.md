@@ -1,47 +1,110 @@
-Fashion Material Intelligence: A Data Analysis Project
+Fashion Material Intelligence: Product & Material Analysis
 
-Project Overview
-This project explores material composition, fibre distribution, recycled content, and product pricing across a simulated fashion product dataset.
-The objective is to understand how materials are distributed across product categories and brands, and to identify patterns that can support material intelligence and fashion business decision-making.
+A Fashion Business & Supply Chain Analytics Portfolio Project
 
-Business Questions
-1. Which materials are most frequently used across the product assortment?
+1. Project Overview
+
+This project examines material composition, fibre distribution, recycled content, and product pricing across a simulated fashion product assortment of 1,000 records.
+
+The objective is to explore how material choices vary across product categories and brands, and how material-related data can support fashion business intelligence and supply-chain decision-making.
+
+2. Business Objectives
+
+The analysis addresses six business questions:
+
+1. Which materials dominate the product assortment?
 2. What is the distribution of natural, synthetic, and regenerated fibres?
 3. How does material composition vary across product categories?
 4. Which materials have the highest average recycled content?
 5. How does average product pricing vary by material?
-6. What are the leading materials across different fashion brands?
+6. How does material composition differ across brands?
 
-Dataset
-- Records: 1,000 simulated fashion product records
-- Format: CSV
-- Currency: Indian Rupees (INR)
-- Data type: Synthetic data created for portfolio analysis
+3. Dataset
 
-The dataset includes product categories, materials, fibre types, recycled content, product prices, production countries, seasons and brands.
+| Attribute            | Description 
+| Records              | 1,000 
+| Brands               | 5 
+| Materials            | 10 
+| Product categories   | 7 
+| Production countries | 5 
+| Currency             | INR 
+| Format               | CSV 
 
-Tools Used
-- MySQL — data querying and analysis
-- GitHub — project documentation and version control
-- Power BI — data visualisation
+The dataset includes product IDs, brands, product categories, materials, fibre types, recycled-content percentages, product prices, production countries, seasons. and gender.
 
-SQL Analysis
-The project includes six areas of analysis:
-1. Material distribution
-2. Fibre-type distribution
-3. Material composition by product category
-4. Recycled content by material
-5. Average product price by material
-6. Material mix by brand
+Data source: Synthetic dataset generated for portfolio analysis. It does not represent actual brand or industry data.
 
-Key Findings
-- Organic Cotton was the most frequently occurring material.
-- Natural fibres accounted for 66.1% of the dataset.
-- Cotton was the leading material in T-shirts and knitwear, while polyester led in dresses.
-- Recycled Polyester ranked highest in average recycled content.
-- Silk, wool, and lyocell had the highest average product prices.
-- Cotton was the leading material across all five simulated brands.
+4. Tools & Technologies
 
-Limitations
-This project uses synthetic data. The findings represent patterns within the generated dataset and should not be interpreted as actual market trends, brand sourcing practices/industry benchmarks.
+- MySQL: Data querying, aggregation and analysis
+- Power BI: Dashboard development and visualisation
+- GitHub: Version control, project organisation and documentation
 
+5. Analytical Findings
+
+Material Distribution
+Cotton was the most frequently occurring material, accounting for 357 products. Polyester followed with 146 products.
+
+Fibre Composition
+- Natural fibres: 66.1%
+- Synthetic fibres: 29.2%
+- Regenerated fibres: 4.7%
+
+Material by Product Category
+- Cotton was the leading material in T-shirts and knitwear.
+- Polyester was the leading material in dresses.
+
+Recycled Content
+Recycled Polyester ranked highest in average recycled content, followed by Cotton and Nylon.
+
+Product Pricing
+Silk, Wool, and Lyocell recorded the three highest average product prices.
+
+Brand Material Mix
+Cotton was the leading material across all five brands in the dataset.
+
+6. Power BI Dashboard
+
+The interactive dashboard includes:
+
+- Product distribution by material
+- Fibre composition
+- Material composition by product category
+- Average recycled content by material
+- Average product price by material
+- Material mix across brands
+
+Interactive filters allow exploration by production country and season.
+
+The Power BI report and PDF export are available in the `powerbi/` directory.
+
+7. Business Relevance
+
+The project demonstrates how structured material data can support:
+
+- Material portfolio analysis
+- Product assortment comparisons
+- Recycled-content monitoring
+- Material-related pricing analysis
+- Brand-level material intelligence
+
+These analyses could form part of a broader fashion supply-chain data and reporting framework.
+
+8. Limitations
+
+The dataset is synthetic and was created for analytical practice. Findings cannot be generalised to actual fashion brands, market pricing, sourcing behaviour or industry-wide material adoption.
+
+Material composition and recycled-content percentages alone are not sufficient to establish the environmental sustainability of a product.
+
+9. Project Structure
+
+- `data/` — Simulated fashion product dataset
+- `sql/` — SQL analysis queries
+- `powerbi/` — Power BI report and PDF output
+- `README.md` — Project documentation
+
+## 10. Project Status
+
+Completed: Dataset preparation, MySQL analysis, Power BI dashboard, and GitHub documentation.
+
+Project focus: Fashion Business Intelligence | Material Intelligence | Supply Chain Analytics
