@@ -63,6 +63,7 @@ Brand Material Mix
 Cotton was the leading material across all five brands in the dataset.
 
 6. Power BI Dashboard
+   ![Fashion Material Intelligence Dashboard](fashion_material_dashboard.png)
 
 The interactive dashboard includes:
 
