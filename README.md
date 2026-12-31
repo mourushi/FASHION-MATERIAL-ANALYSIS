@@ -20,15 +20,14 @@ The analysis addresses six business questions:
 6. How does material composition differ across brands?
 
 3. Dataset
-
-| Attribute            | Description 
-| Records              | 1,000 
-| Brands               | 5 
-| Materials            | 10 
-| Product categories   | 7 
-| Production countries | 5 
-| Currency             | INR 
-| Format               | CSV 
+ 
+| Records: 1,000 
+| Brands: 5 
+| Materials: 10 
+| Product categories: 7 
+| Production countries: 5 
+| Currency: INR 
+| Format: CSV 
 
 The dataset includes product IDs, brands, product categories, materials, fibre types, recycled-content percentages, product prices, production countries, seasons. and gender.
 
